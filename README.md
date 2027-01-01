@@ -1,4 +1,4 @@
-# Adisyon
+# adisyon.ai
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,110 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Adisyon is a company surfaced via the API Evangelist harvest backlog (source: search-demand) and added to the network as a stub for full-pipeline profiling.
-- https://adisyon.ai
+adisyon.ai is an Istanbul-based, AI-assisted point-of-sale and order management platform for restaurants, cafes, fast food outlets, greengrocers, water dealers, pet shops and courier companies. It brings table and waiter orders, phone and WhatsApp orders handled by an AI assistant with caller ID, QR menus, self-service kiosks, online ordering and delivery-platform integrations (Yemeksepeti, Uber Eats, Trendyol Go, Migros Yemek) into one panel, alongside courier tracking, reservations, stock and recipe management, shift tracking and AI-generated reports. No public developer API documentation was found on its site.
+
+**Areas:** Company · Point of Sale · Restaurants · Order Management · QR Menu · Delivery · Artificial Intelligence · Turkey
+
+## adisyon.ai on APIs.io
+
+Everything profiled for adisyon.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/adisyon-ai/](https://apis.io/providers/adisyon-ai/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [adisyon.ai Domain Security](https://apis.io/security/adisyon-ai/adisyon-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [adisyon.ai Plans Pricing](https://apis.io/plans/adisyon-ai/adisyon-ai-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [adisyon.ai Rate Limits](https://apis.io/rate-limits/adisyon-ai/adisyon-ai-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://adisyon.ai)
+- [Pricing](https://adisyon.ai/fiyatlar)
+- [Sign up](https://adisyon.ai/magaza-girisi?mode=signup)
+- [Support](https://adisyon.ai/iletisim)
+- [Blog](https://adisyon.ai/blog)
+- [Terms of service](https://adisyon.ai/kullanim-sartlari)
+- [Privacy policy](https://adisyon.ai/gizlilik-politikasi)
+
+## API Evangelist rating
+
+**Kin Score 17.3** — emerging · rubric 0.42.1 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 7.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 5.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/adisyon-ai/](https://apis.io/providers/adisyon-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for adisyon.ai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/adisyon-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
